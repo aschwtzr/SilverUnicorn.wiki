@@ -9,6 +9,6 @@ This is where you can come in. We're really excited about the potential this typ
 ![We won!](https://raw.githubusercontent.com/aschwtzr/SilverUnicorn/master/media/Slack%20for%20iOS%20Upload%20(1).jpg)
 
 Fun Facts: 
-The original project was built over the course of 67 hours at the Reality, Virtually, Hackathon! sponsored by the MIT Media Lab. 
-Although all group members slept at some point, at no point since first convening on Saturday did all participants sleep at the same time. 
-No robots were harmed in the making of this project, no matter what Erlich Bachman says.
+* The original project was built over the course of 67 hours at the Reality, Virtually, Hackathon! sponsored by the MIT Media Lab. 
+* Although all group members slept at some point, at no point since first convening on Saturday did all participants sleep at the same time. 
+* No robots were harmed in the making of this project, no matter what Erlich Bachman says.
